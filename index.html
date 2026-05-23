@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Par-alarm | yamtomworks</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #111313;
+        --panel: #191c1d;
+        --text: #f3f5f0;
+        --muted: #aeb4ad;
+        --accent: #e5fb22;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      }
+      main {
+        width: min(560px, 100%);
+        padding: 40px 32px;
+        border: 1px solid #303536;
+        border-radius: 8px;
+        background: var(--panel);
+      }
+      h1 {
+        margin: 0 0 12px;
+        color: var(--accent);
+        font-size: clamp(30px, 8vw, 42px);
+        letter-spacing: 0;
+      }
+      p {
+        margin: 0 0 28px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+      }
+      a {
+        color: var(--text);
+        text-decoration-color: var(--accent);
+        text-underline-offset: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Par-alarm</h1>
+      <p>音量や振動をリアルタイムに監視し、設定したしきい値に達したときにアラームで知らせるアプリです。</p>
+      <nav aria-label="Information">
+        <a href="https://yamtomworks.github.io/paralarm/support.html">サポート / Support</a>
+        <a href="https://yamtomworks.github.io/paralarm/privacy_policy.html">プライバシーポリシー</a>
+        <a href="https://yamtomworks.github.io/paralarm/disclaimer.html">免責事項</a>
+      </nav>
+    </main>
+  </body>
+</html>
